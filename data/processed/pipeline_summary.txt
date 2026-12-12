@@ -1,0 +1,74 @@
+AFTER THE PEAK - DATA PIPELINE SUMMARY
+Run on: 2026-11-12 22:14
+
+1. Analysis dates (rail replacement trips = trackwork indicator)
+   Weekday  Wed 25 Nov 2026   replacement trips: 8   (substitute date)
+   Saturday Sat 21 Nov 2026   replacement trips: 18   (preferred date)
+   Sunday   Sun 22 Nov 2026   replacement trips: 8   (preferred date)
+
+2. Trips analysed (school and rail replacement buses excluded)
+   Weekday  47,884
+   Saturday 32,093
+   Sunday   27,051
+
+3. Route types in the feed
+       2  Train         17 routes
+       4  Ferry         24 routes
+     106  Train         27 routes
+     204  Coach        163 routes
+     205  Coach        136 routes
+     401  Metro          1 routes
+     700  Bus        1,170 routes
+     712  Bus        8,651 routes
+     714  Bus           72 routes
+     900  Light rail     6 routes
+
+4. Greater Sydney coverage
+   SA2 areas: 372   residents: 5,231,341   stops in Greater Sydney with service: 26,928
+   SA2s with SEIFA decile: 361 of 372
+
+5. Share of Greater Sydney residents near a frequent stop
+   Weekday 8 am : 67.6%
+   Weekday 9 pm : 44.8%
+   Saturday 9 pm: 39.8%
+   Sunday 8 am  : 45.5%
+   Sunday 9 pm  : 37.9%
+
+6. Frequent stops by hour (count of stops with >= 4 departures)
+ day_type   h8  h12  h18  h21  h23
+  Weekday 8996 6440 9454 3622 1869
+ Saturday 4948 5665 4710 2804 1808
+   Sunday 3799 4586 4054 2441 1362
+
+7. Retention at 9 pm by IRSD decile (median across SA2s; 1 = most disadvantaged)
+ irsd_decile n_sa2 weekday saturday sunday
+           1    45    0.55     0.50   0.45
+           2    20    0.32     0.28   0.28
+           3    19    0.70     0.67   0.63
+           4    24    0.66     0.49   0.41
+           5    33    0.56     0.43   0.43
+           6    26    0.67     0.67   0.67
+           7    34    0.81     0.78   0.78
+           8    37    0.87     0.76   0.65
+           9    44    0.61     0.48   0.47
+          10    79    0.71     0.62   0.56
+
+8. Share of Greater Sydney residents near a frequent stop, one mode at a time
+       mode weekday_8am sunday_9pm
+      Train       21.1%      18.7%
+      Metro        5.6%       5.6%
+ Light rail        2.5%       1.8%
+        Bus       61.3%      24.3%
+      Ferry        0.4%       0.0%
+  All modes       67.6%      37.9%
+
+9. Files for the Shiny app (data/processed)
+   chosen_dates.rds           0.3 KB
+   sa2_hourly.rds            55.4 KB
+   sa2_map.rds              264.4 KB
+   sa2_mode_hourly.rds       49.2 KB
+   sa2_summary.rds           11.9 KB
+   stop_hourly.rds          377.1 KB
+   stop_mode_hourly.rds     329.6 KB
+   stops.rds                505.8 KB
+   sydney_hourly.rds          0.9 KB

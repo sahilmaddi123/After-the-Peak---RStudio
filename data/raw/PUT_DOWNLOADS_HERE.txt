@@ -1,0 +1,13 @@
+Input data for the pipeline (run_all.R).
+
+Included in this folder:
+  2021Census_G01_NSW_SA1.csv                           ABS 2021 Census population by SA1 (NSW)
+  Statistical Area Level 2, Indexes, SEIFA 2021.xlsx   ABS SEIFA 2021 by SA2
+
+Not included because they are too large. To rebuild the data, add these three files here
+without unzipping or renaming them:
+  full_greater_sydney_gtfs.zip       Transport for NSW Timetables Complete GTFS (31 Oct 2026, 298 MB)
+  SA1_2021_AUST_SHP_GDA2020.zip      ABS SA1 boundaries 2021 (96 MB)
+  SA2_2021_AUST_SHP_GDA2020.zip      ABS SA2 boundaries 2021 (49 MB)
+
+See README.md, section 3, for sources. The app itself does not need any of these files.
