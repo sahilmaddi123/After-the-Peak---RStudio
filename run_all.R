@@ -1,0 +1,7 @@
+start <- Sys.time()
+source(file.path("R", "00_setup.R"))
+source(file.path("R", "01_gtfs_frequency.R"))
+source(file.path("R", "02_abs_inputs.R"))
+source(file.path("R", "03_access.R"))
+source(file.path("R", "04_summary.R"))
+message(sprintf("\nAll done in %.1f minutes.", as.numeric(difftime(Sys.time(), start, units = "mins"))))
