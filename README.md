@@ -2,8 +2,6 @@
 
 DATA5002 Data Visualisation, Assignment 2 (2026 T3, UNSW Sydney)
 
-Team: Tirth Jayant Bharucha (z5735644), Sahil Vilas Maddi (z5732624), Pranit Vijay Kolekar (z5732652), Jiaqi Su (z5423381)
-
 **Live app:** https://data5002-afterpeak.shinyapps.io/after-the-peak/
 
 A two-tab R Shiny app. **The Story** is a four-chapter narrative showing how access to frequent public transport in Greater Sydney shrinks after the morning peak, and which areas lose it most. **Explore My Area** is a dashboard where users check any area by hour, day type and transport mode.
